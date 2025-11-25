@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Socket.IO Chat Test</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <script src="script.js" type="module"></script> -->
+</head>
+<body>
+    <div class="chat-container">
+        <div class="header">
+            <h1>Socket.IO Chat Test</h1>
+            <div class="status" id="status">Connecting...</div>
+        </div>
+        
+        <div class="room-info">
+            <div>Current Room: <span id="current-room">General</span></div>
+            <div class="room-controls">
+                <input type="text" id="room-input" placeholder="Enter room name">
+                <button type="button" id="room-button">Join Room</button>
+            </div>
+        </div>
+
+        <div id="message-container">
+            <div class="message system">
+                Welcome to Socket.IO Chat! Start by joining a room or just start chatting.
+            </div>
+        </div>
+
+        <div class="input-container">
+            <div class="input-group">
+                <input type="text" id="message-input" placeholder="Type your message here...">
+                <button type="submit" id="send-button">Send</button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <!-- Then load your script -->
+    <script src="script.js"></script>
+</body>
+</html>
